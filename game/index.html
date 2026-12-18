@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Rot — 720 rotting cards</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="brand">
+    <div id="game-title">LANTERN ROT</div>
+    <div id="hook">Every card you hold rots — play it for teeth, or let it spoil into compost.</div>
+  </div>
+  <div id="axes">
+    <span>720 cards</span><span>6 suits</span><span>16 keywords</span><span>120 rivals</span>
+    <span>12 bosses</span><span>240-duel ladder</span><span>96 relics</span><span>12 modes</span><span>48 medals</span>
+  </div>
+  <nav id="topnav">
+    <button data-nav="title">Modes</button>
+    <button data-nav="ladder">Ladder</button>
+    <button data-nav="collection">Collection 720</button>
+    <button data-nav="medals">Medals</button>
+  </nav>
+</header>
+
+<main id="table-wrap">
+  <aside id="left-rail">
+    <section id="rival-panel" class="panel"></section>
+    <section id="hero-panel" class="panel"></section>
+    <section id="relic-panel" class="panel"></section>
+    <div id="actions">
+      <button id="btn-attack-all">Attack with all</button>
+      <button id="btn-end-turn">End turn ▸</button>
+    </div>
+    <p id="hint">Click a card, then a glowing lane. Click your unit, then a target. Rot = +1 Attack per point; at 4 Rot the card spoils into +1 energy.</p>
+  </aside>
+
+  <section id="table">
+    <div id="foe-hand" class="hand-row"></div>
+    <div id="foe-lanes" class="lanes"></div>
+    <div id="midline"><span id="turn-banner"></span></div>
+    <div id="player-lanes" class="lanes"></div>
+    <div id="player-hand" class="hand-row"></div>
+  </section>
+
+  <aside id="right-rail">
+    <section class="panel" id="log-panel">
+      <h3>Battle log</h3>
+      <div id="log"></div>
+    </section>
+    <section class="panel" id="legend-panel">
+      <h3>Keywords (16)</h3>
+      <div id="legend"></div>
+    </section>
+  </aside>
+</main>
+
+<div id="overlay" class="hidden"><div id="overlay-card"></div></div>
+
+<script src="src/data.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/ui.js"></script>
+</body>
+</html>
